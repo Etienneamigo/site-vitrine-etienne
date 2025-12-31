@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Etienne Amigo — Création de sites web à Marseille</title>
+    <meta
+      name="description"
+      content="Création de sites vitrines et e-commerce sur mesure à Marseille. Performance, SEO, contrôle total. Devis rapide."
+    />
+
+    <meta property="og:title" content="Etienne Amigo — Création de sites web" />
+    <meta property="og:description" content="Sites vitrines & e-commerce sur mesure. Basé à Marseille." />
+    <meta property="og:type" content="website" />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo" href="#top">Etienne Amigo</a>
+
+        <nav class="nav" aria-label="Navigation principale">
+          <a href="#services">Services</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <p class="pill">Marseille • Sites vitrines & e-commerce</p>
+            <h1>Création de sites web sur mesure, avec contrôle total</h1>
+            <p>
+              Je réalise des sites rapides, propres et maintenables (vitrine & e-commerce),
+              avec un focus performance, SEO et sécurité.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn" href="#contact">Demander un devis</a>
+              <a class="btn btn--ghost" href="#portfolio">Voir le portfolio</a>
+              <a class="btn btn--ghost" href="tel:+33782048308">Appeler</a>
+            </div>
+
+            <div class="contact-inline">
+              <a class="link" href="tel:+33782048308">📞 +33 7 82 04 83 08</a>
+              <span class="dot">•</span>
+              <a class="link" href="mailto:etienne.amigo@icloud.com">✉️ etienne.amigo@icloud.com</a>
+            </div>
+          </div>
+
+          <div class="hero__card" role="presentation">
+            <p class="kicker">Disponible</p>
+            <p class="big">Réponse sous 24h</p>
+            <p class="muted">Stack sur mesure • Déploiement • Maintenance</p>
+
+            <div class="mini-actions">
+              <a class="btn btn--mini" id="whatsappBtn" href="#" target="_blank" rel="noreferrer">
+                WhatsApp
+              </a>
+              <a class="btn btn--mini btn--ghost" href="mailto:etienne.amigo@icloud.com">
+                Email
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="container">
+          <h2>Services</h2>
+          <p class="section__lead">Du site vitrine au e-commerce, avec une base technique solide.</p>
+
+          <div class="grid">
+            <article class="card">
+              <h3>Site vitrine</h3>
+              <p>Design propre, responsive, SEO de base, vitesse et conversion.</p>
+            </article>
+
+            <article class="card">
+              <h3>E-commerce</h3>
+              <p>Catalogue, paiement, pages produits optimisées, tracking & analytics.</p>
+            </article>
+
+            <article class="card">
+              <h3>Maintenance & sécurité</h3>
+              <p>Mises à jour, sauvegardes, durcissement, monitoring, optimisation.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="section section--alt">
+        <div class="container">
+          <h2>Portfolio</h2>
+          <p class="section__lead">Quelques sites réalisés (Shopify).</p>
+
+          <div class="grid">
+            <article class="card">
+              <h3>Apeebijoux</h3>
+              <p>Boutique e-commerce.</p>
+              <a class="link" href="https://apeebijoux.fr" target="_blank" rel="noreferrer">apeebijoux.fr →</a>
+            </article>
+
+            <article class="card">
+              <h3>TokyWatch</h3>
+              <p>E-commerce / marque.</p>
+              <a class="link" href="https://tokywatch.com" target="_blank" rel="noreferrer">tokywatch.com →</a>
+            </article>
+
+            <article class="card">
+              <h3>Casa Wedding</h3>
+              <p>Vitrine / mariage.</p>
+              <a class="link" href="https://casaweddingbysofiamariage.com" target="_blank" rel="noreferrer">
+                casaweddingbysofiamariage.com →
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h2>Contact</h2>
+          <p class="section__lead">Dis-moi ce que tu veux faire, je reviens vers toi rapidement.</p>
+
+          <div class="contact-cards">
+            <div class="card">
+              <h3>Coordonnées</h3>
+              <p class="muted">Marseille</p>
+              <p><a class="link" href="tel:+33782048308">📞 +33 7 82 04 83 08</a></p>
+              <p><a class="link" href="mailto:etienne.amigo@icloud.com">✉️ etienne.amigo@icloud.com</a></p>
+              <p class="muted" style="margin-top:10px;">Ou WhatsApp :</p>
+              <p><a class="link" id="whatsappLink" href="#" target="_blank" rel="noreferrer">Ouvrir WhatsApp →</a></p>
+            </div>
+
+            <form class="form card" id="contactForm">
+              <h3>Message rapide</h3>
+
+              <label>
+                Nom
+                <input type="text" name="name" placeholder="Votre nom" required />
+              </label>
+
+              <label>
+                Email
+                <input type="email" name="email" placeholder="vous@exemple.com" required />
+              </label>
+
+              <label>
+                Message
+                <textarea name="message" rows="5" placeholder="Vitrine / e-commerce ? délais ? budget ?" required></textarea>
+              </label>
+              <div class="cf-turnstile" data-sitekey="TON_SITE_KEY_ICI"></div>
+
+              <button class="btn" type="submit">Envoyer</button>
+              <p class="muted" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>© <span id="year"></span> Etienne Amigo — Marseille</p>
+        <div class="footer__links">
+          <a href="#top">Haut de page</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  </body>
+</html>
